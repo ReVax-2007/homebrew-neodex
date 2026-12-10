@@ -17,6 +17,7 @@ cask "neodex" do
 
   app "neoDEX.app"
   binary "#{appdir}/neoDEX.app/Contents/Resources/neodex"
+  binary "#{appdir}/neoDEX.app/Contents/Resources/neodex", target: "neo"
   binary "#{appdir}/neoDEX.app/Contents/MacOS/neodexd"
 
   # The app is signed ad hoc, not notarized, so Gatekeeper refuses a quarantined copy.
