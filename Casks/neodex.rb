@@ -1,6 +1,6 @@
 cask "neodex" do
-  version "0.1.0"
-  sha256 "3ba1f5c47635892490058448c8d7cec679f5ef568bb5536f6a4fd17cb231d052"
+  version "0.1.1"
+  sha256 "974092ee7da7046f2003fa6d9a9c0707c50821c39c5dc85c8cc234a07ea863c7"
 
   url "https://github.com/ReVax-2007/neodex/releases/download/v#{version}/neoDEX-#{version}-arm64.zip"
   name "neoDEX"
@@ -16,6 +16,7 @@ cask "neodex" do
   depends_on macos: :ventura
 
   app "neoDEX.app"
+  binary "#{appdir}/neoDEX.app/Contents/Resources/neodex"
   binary "#{appdir}/neoDEX.app/Contents/MacOS/neodexd"
 
   # The app is signed ad hoc, not notarized, so Gatekeeper refuses a quarantined copy.
