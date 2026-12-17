@@ -1,6 +1,6 @@
 cask "neodex" do
-  version "0.2.2"
-  sha256 "bf235bd7c2405e3732b95e7f90046ac399176272b892c28d6cea1addade4f11d"
+  version "0.2.3"
+  sha256 "e5b228f48f7c9341afbbd939077427523201d9cf4be2e4edef44f8930e591af3"
 
   url "https://github.com/ReVax-2007/neodex/releases/download/v#{version}/neoDEX-#{version}-arm64.zip"
   name "neoDEX"
